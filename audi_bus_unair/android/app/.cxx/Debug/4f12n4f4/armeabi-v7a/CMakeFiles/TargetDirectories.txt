@@ -1,0 +1,2 @@
+C:/audibus/audi_bus_unair/audi_bus_unair/android/app/.cxx/Debug/4f12n4f4/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/audibus/audi_bus_unair/audi_bus_unair/android/app/.cxx/Debug/4f12n4f4/armeabi-v7a/CMakeFiles/rebuild_cache.dir
